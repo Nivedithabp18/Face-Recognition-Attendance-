@@ -1,1 +1,44 @@
+# Virtual environment
 venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & databases
+*.log
+*.sqlite3
+*.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE configs
+.vscode/
+.idea/
+
+# Environment files
+*.env
+
+# Large data files (if any)
+*.pkl
+*.h5
+*.dat
+*.model
+
+# Ignore everything in site-packages (just in case venv slipped in)
+*/site-packages/
+"venv/" 
